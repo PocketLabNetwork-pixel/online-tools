@@ -1,4 +1,7 @@
 # PocketLab Network
+## Browse All 413 Free Online Tools
+
+[Explore the complete PocketLab Network tool catalog](CATALOG.md)
 
 Free online tools for developers, students,
 professionals and everyday users.
